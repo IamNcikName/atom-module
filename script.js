@@ -288,7 +288,23 @@
   if (qqScanButton) {
     qqScanButton.addEventListener("click", function () {
       if (window.matchMedia("(max-width: 900px)").matches) {
-        window.location.href = "https://pd.qq.com/s/ey1z0t4q5i";
+        const channelPage = "https://pd.qq.com/qqweb/qunpro/share?_wv=3&_wwv=128&appChannel=share&biz=ka&businessType=9&from=246610&inviteCode=2QAXbVS7olD&mainSourceId=share&platformSource=web&subSourceId=others";
+        const timestamp = Date.now();
+        const qqScheme = "mqqapi://forward/url?" + encodeURIComponent(
+          "src_type=web&version=1&url_prefix=" + btoa(channelPage) + "&t=" + timestamp
+        );
+        let leftPage = false;
+        const markLeft = function () {
+          if (document.hidden) leftPage = true;
+        };
+        document.addEventListener("visibilitychange", markLeft);
+        window.location.href = qqScheme;
+        window.setTimeout(function () {
+          document.removeEventListener("visibilitychange", markLeft);
+          if (!leftPage && !document.hidden) {
+            window.location.href = "https://pd.qq.com/s/ey1z0t4q5i";
+          }
+        }, 1600);
       }
     });
   }
