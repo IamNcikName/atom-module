@@ -15,8 +15,12 @@
 
   function applyTheme(theme) {
     root.dataset.theme = theme;
+    const isDark = theme === "dark" || (theme === "auto" && systemPrefersDark());
+    document.querySelectorAll(".theme-preview").forEach(function (img) {
+      const nextSrc = isDark ? img.dataset.dark : img.dataset.light;
+      if (nextSrc && img.getAttribute("src") !== nextSrc) img.src = nextSrc;
+    });
     if (themeToggle) {
-      const isDark = theme === "dark" || (theme === "auto" && systemPrefersDark());
       themeToggle.setAttribute("aria-label", isDark ? "切换浅色模式" : "切换深色模式");
       themeToggle.setAttribute("title", isDark ? "切换浅色模式" : "切换深色模式");
     }
