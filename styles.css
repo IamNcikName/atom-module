@@ -1481,6 +1481,13 @@ button {
   display: none;
 }
 
+.qq-mobile-icon {
+  display: none;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
 .qq-download:hover .qq-label-default,
 .qq-download:focus-within .qq-label-default {
   display: none;
@@ -1902,7 +1909,7 @@ button {
     order: -1;
     max-width: 100%;
     width: 100%;
-    height: min(70svh, 500px);
+    height: min(58svh, 420px);
     margin-inline: auto;
   }
 
@@ -1935,8 +1942,20 @@ button {
 
   .section__head .label-large,
   .download-panel__eyebrow {
-    font-size: 22px;
-    line-height: 30px;
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .section__head h2,
+  .download-panel__copy h2 {
+    font-size: 26px;
+    line-height: 1.25;
+  }
+
+  .section__head p,
+  .download-panel__copy > p {
+    font-size: 14px;
+    line-height: 1.75;
   }
 
   .module-pill {
@@ -1996,6 +2015,14 @@ button {
   .qq-download:hover .qq-label-default,
   .qq-download:focus-within .qq-label-default {
     display: inline !important;
+  }
+
+  .qq-mobile-icon {
+    display: block;
+  }
+
+  .qq-view-channel {
+    display: none;
   }
 
   .bottom-nav {
