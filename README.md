@@ -46,7 +46,7 @@ https://pd.qq.com/s/ey1z0t4q5i
 - 支持浅色 / 深色主题，默认跟随系统，右上角按钮可手动切换并记忆选择。
 - 使用 Material Design 3 色彩角色、字体层级、形状、状态层与 Ripple 反馈。
 - 全站使用本地自托管的 Google Sans，中文回退到 Noto Sans SC。
-- 移动端使用底部 Navigation bar；桌面端使用顶部 Primary tabs。
+- 移动端去除底部 Navigation bar；预览图置于首屏顶部并去除背景框，保留底部渐变；隐藏数据卡片；下方区块标题字号加大，胶囊整体缩小；桌面端使用顶部 Primary tabs。
 - 使用 M3 Emphasized 缓动实现首屏 Shared Axis / Fade Through 入场、滚动 Reveal、筛选卡片过渡、FAQ 展开动画、主题 Fade 切换和 Ripple 反馈。
 - 如需强制指定主题，可在地址后添加 `?theme=light` 或 `?theme=dark`。
 - 页面无外部字体、图标或脚本依赖，可离线预览。

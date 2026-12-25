@@ -283,6 +283,16 @@
     });
   });
 
+  /* ---------- Mobile: QR-scan button opens QQ channel directly ---------- */
+  const qqScanButton = document.querySelector(".qq-download .m3-button");
+  if (qqScanButton) {
+    qqScanButton.addEventListener("click", function () {
+      if (window.matchMedia("(max-width: 900px)").matches) {
+        window.location.href = "https://pd.qq.com/s/ey1z0t4q5i";
+      }
+    });
+  }
+
   /* ---------- Footer year ---------- */
   if (year) year.textContent = String(new Date().getFullYear());
 })();
