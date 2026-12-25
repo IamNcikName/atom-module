@@ -1718,6 +1718,17 @@ button {
   font-weight: 700;
 }
 
+.footer__author-link {
+  color: var(--md-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color var(--duration-short) var(--easing-standard);
+}
+
+.footer__author-link:hover {
+  color: var(--md-tertiary);
+}
+
 /* ---------------- Bottom navigation bar ---------------- */
 
 .bottom-nav {
