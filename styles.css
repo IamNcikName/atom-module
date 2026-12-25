@@ -1933,10 +1933,10 @@ button {
     width: 58%;
   }
 
-  .section__head h2,
-  .download-panel__copy h2 {
-    font-size: 36px;
-    line-height: 1.2;
+  .section__head .label-large,
+  .download-panel__eyebrow {
+    font-size: 22px;
+    line-height: 30px;
   }
 
   .module-pill {
