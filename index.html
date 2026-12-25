@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6750A4">
+  <meta name="description" content="原子模块 —— 为 OriginOS 6 打造的系统增强工具。集成桌面、状态栏、控制中心、隐私权限、苹果互联等模块，支持 Material Design 3 风格控制台。">
+  <title>原子模块 · OriginOS 6 系统增强</title>
+  <script>
+    (function () {
+      try {
+        var query = new URLSearchParams(window.location.search).get("theme");
+        var saved = localStorage.getItem("atom-module-theme");
+        var theme = (query === "light" || query === "dark") ? query : saved;
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="top-app-bar" id="topBar">
+    <div class="top-app-bar__inner">
+      <a class="brand" href="#" aria-label="原子模块 首页">
+        <img class="brand__icon" src="assets/icon.png" alt="" width="40" height="40">
+        <span class="brand__title">原子模块</span>
+      </a>
+
+      <nav class="primary-tabs" aria-label="主导航">
+        <a class="primary-tab" href="#highlights" data-nav="highlights">使用体验</a>
+        <a class="primary-tab" href="#features" data-nav="features">模块能力</a>
+        <a class="primary-tab" href="#download" data-nav="download">获取方式</a>
+        <a class="primary-tab" href="#faq" data-nav="faq">常见问题</a>
+      </nav>
+
+      <div class="top-app-bar__actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="切换深色模式" title="切换深色模式">
+          <span class="theme-icon theme-icon--sun">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12Zm0-16a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1Zm0 18a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1ZM2 12a1 1 0 0 1 1-1h1a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1Zm18 0a1 1 0 0 1 1-1h1a1 1 0 1 1 0 2h-1a1 1 0 0 1-1-1ZM5.05 5.05a1 1 0 0 1 1.41 0l.71.71A1 1 0 0 1 5.76 7.17l-.71-.71a1 1 0 0 1 0-1.41Zm11.78 11.78a1 1 0 0 1 1.41 0l.71.71a1 1 0 0 1-1.41 1.41l-.71-.7a1 1 0 0 1 0-1.42ZM18.95 5.05a1 1 0 0 1 0 1.41l-.71.71a1 1 0 1 1-1.41-1.41l.7-.71a1 1 0 0 1 1.42 0ZM7.17 16.83a1 1 0 0 1 0 1.41l-.71.71a1 1 0 0 1-1.41-1.41l.7-.71a1 1 0 0 1 1.42 0Z"/></svg>
+          </span>
+          <span class="theme-icon theme-icon--moon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1Z"/></svg>
+          </span>
+        </button>
+        <a class="m3-button m3-button--filled top-app-bar__cta" href="https://pd.qq.com/s/ey1z0t4q5i" target="_blank" rel="noopener">
+          加入 QQ 频道
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 id="heroTitle" class="display-large">让 OriginOS 6<br><span class="text-primary">更合你的心意</span></h1>
+
+          <p class="hero__lead body-large">
+            一款面向 OriginOS 6 的模块集合应用，将多个系统增强模块整合到统一的管理界面中，无需在多个模块之间来回切换，通过一个应用即可管理不同系统组件的增强功能
+          </p>
+
+          <div class="hero__actions">
+            <a class="m3-button m3-button--filled m3-button--large" href="#download">
+              前往获取界面
+            </a>
+            <a class="m3-button m3-button--outlined m3-button--large" href="#features">浏览模块能力</a>
+          </div>
+
+          <div class="stat-row" role="list" aria-label="产品数据">
+            <div class="stat-card" role="listitem">
+              <span class="label-medium">精选模块</span>
+              <strong class="headline-medium">19</strong>
+              <span class="body-small">覆盖系统常用场景</span>
+            </div>
+            <div class="stat-card" role="listitem">
+              <span class="label-medium">统一控制台</span>
+              <strong class="headline-medium">1</strong>
+              <span class="body-small">所有增强集中管理</span>
+            </div>
+            <div class="stat-card" role="listitem">
+              <span class="label-medium">设计语言</span>
+              <strong class="headline-medium">M3</strong>
+              <span class="body-small">Material Design 3</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="stage">
+            <div class="phone-pair">
+              <div class="device device--back">
+                <div class="device__screen">
+                  <img src="assets/app-modules.jpg" alt="原子模块模块列表界面" width="900" height="1936">
+                </div>
+              </div>
+              <div class="device device--front">
+                <div class="device__screen">
+                  <img src="assets/app-status.jpg" alt="原子模块运行状态界面" width="900" height="1936">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tonal" id="highlights" aria-labelledby="highlightsTitle">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="label-large text-primary">使用体验</span>
+          <h2 id="highlightsTitle" class="headline-large">一个控制台，管理所有增强</h2>
+          <p class="body-large">不需要安装、配置多个不同模块。使用原子模块一次即可获得数十种不同模块功能。</p>
+        </div>
+        <div class="highlight-grid">
+          <article class="card card--filled highlight-card reveal">
+            <span class="highlight-number label-large">01</span>
+            <h3 class="title-large">可视化设置</h3>
+            <p class="body-medium">大部分模块拥有设置面板，可按需设置功能项；部分模块提供预设选项，降低上手成本。</p>
+          </article>
+          <article class="card card--filled highlight-card reveal">
+            <span class="highlight-number label-large">02</span>
+            <h3 class="title-large">模块独立开关</h3>
+            <p class="body-medium">每个模块独立启用，互不干扰。不需要的功能可以保持关闭，减少对日常使用的影响。</p>
+          </article>
+          <article class="card card--filled highlight-card reveal">
+            <span class="highlight-number label-large">03</span>
+            <h3 class="title-large">按需激活</h3>
+            <p class="body-medium">部分进阶模块支持赞助激活，激活后解锁完整功能，并可在设备上查看当前状态。</p>
+          </article>
+          <article class="card card--filled highlight-card reveal">
+            <span class="highlight-number label-large">04</span>
+            <h3 class="title-large">持续迭代</h3>
+            <p class="body-medium">定期加入全新模块与功能，每次更新都是不一样的体验。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="featuresTitle">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="label-large text-primary">模块能力</span>
+          <h2 id="featuresTitle" class="headline-large">把系统细节，交还给你</h2>
+          <p class="body-large">覆盖系统美化、功能补全与工具增强三大类功能；每个模块独立开关，独立设置。</p>
+        </div>
+
+        <div class="module-marquee reveal" aria-label="原子模块功能模块">
+          <div class="marquee marquee--back marquee--tone-a" data-speed="24">
+            <div class="marquee__track">
+              <div class="marquee__group">
+                <span class="module-pill">锁屏运营商文本</span>
+                <span class="module-pill">相机120Hz解锁</span>
+                <span class="module-pill">悬浮通知回弹</span>
+                <span class="module-pill">导航条自动隐藏</span>
+                <span class="module-pill">蓝心小V音效增强</span>
+                <span class="module-pill">原子岛调节</span>
+                <span class="module-pill">桌面Dock调节</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="marquee marquee--front marquee--tone-b" data-speed="28">
+            <div class="marquee__track">
+              <div class="marquee__group">
+                <span class="module-pill">隐私权限监测</span>
+                <span class="module-pill">专注模式分享隐藏</span>
+                <span class="module-pill">电池数字镂空</span>
+                <span class="module-pill">3D壁纸补全</span>
+                <span class="module-pill">隐藏后台清除按钮</span>
+                <span class="module-pill">锁屏震动效果</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="marquee marquee--back marquee--tone-c" data-speed="22">
+            <div class="marquee__track">
+              <div class="marquee__group">
+                <span class="module-pill">桌面图标调节</span>
+                <span class="module-pill">控制中心调节</span>
+                <span class="module-pill">刷卡界面优化</span>
+                <span class="module-pill">锁屏断网验密</span>
+                <span class="module-pill">控制中心样式设置优化</span>
+                <span class="module-pill">Apple互联解锁</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download" aria-labelledby="downloadTitle">
+      <div class="container">
+        <div class="download-panel reveal">
+          <div class="download-panel__copy">
+            <span class="label-large download-panel__eyebrow">获取方式</span>
+            <h2 id="downloadTitle" class="headline-large">加入 QQ 频道，获取最新版本</h2>
+            <p class="body-large">首次安装需通过 QQ 频道获取App安装包，后续版本更新可直接在App内获取并安装；频道内也提供使用说明、更新日志与问题反馈渠道</p>
+            <div class="download-panel__actions">
+              <div class="qq-download">
+                <button class="m3-button m3-button--filled m3-button--large" type="button">
+                  <span class="qq-label-default">加入 QQ 频道</span>
+                  <span class="qq-label-hover">手机 QQ 扫描</span>
+                </button>
+                <div class="qq-qr-popover" role="tooltip">
+                  <img src="assets/qq-channel-qr.png" alt="QQ频道二维码" width="160" height="160">
+                  <span class="body-small">手机 QQ 扫码加入频道</span>
+                </div>
+              </div>
+              <a class="m3-button m3-button--outlined m3-button--large" href="https://pd.qq.com/s/ey1z0t4q5i" target="_blank" rel="noopener">
+                查看频道
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v2h6.59L4.3 18.29l1.41 1.42L17 8.41V15h2V5H9Z"/></svg>
+              </a>
+            </div>
+            <p class="download-panel__note body-small">链接将在新窗口打开，请使用 QQ 扫码或直接跳转加入频道。</p>
+          </div>
+          <div class="download-steps" aria-label="下载步骤">
+            <div class="step-card">
+              <span class="step__index label-large">1</span>
+              <div><strong class="title-small">加入 QQ 频道</strong><p class="body-small">打开频道链接，加入原子模块发布频道。</p></div>
+            </div>
+            <div class="step-card">
+              <span class="step__index label-large">2</span>
+              <div><strong class="title-small">下载安装包</strong><p class="body-small">在频道文件中获取当前正式版 APK。</p></div>
+            </div>
+            <div class="step-card">
+              <span class="step__index label-large">3</span>
+              <div><strong class="title-small">启用模块</strong><p class="body-small">安装后在 LSPosed 作用域中启用，并按需授权。</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tonal" id="faq" aria-labelledby="faqTitle">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <span class="label-large text-primary">常见问题</span>
+          <h2 id="faqTitle" class="headline-large">安装前，你可能想知道</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary class="title-medium">运行原子模块需要什么环境？</summary>
+            <p class="body-medium">需要 OriginOS 6 设备、LSPosed（或兼容的 Xposed 框架）以及 Root 权限。不同功能对应的系统应用作用域可能不同，请按照频道内的安装说明启用。</p>
+          </details>
+          <details>
+            <summary class="title-medium">如何获取安装包和更新？</summary>
+            <p class="body-medium">加入上方 QQ 频道后，在频道内获取安装包、更新日志和使用说明。版本更新也会在频道内同步发布。</p>
+          </details>
+          <details>
+            <summary class="title-medium">为什么有些模块显示需要激活？</summary>
+            <p class="body-medium">部分进阶模块采用赞助激活方式。你可以在 App 内查看激活状态和说明；激活码的获取方式同样在 QQ 频道内公布。</p>
+          </details>
+          <details>
+            <summary class="title-medium">开启模块后需要重启设备吗？</summary>
+            <p class="body-medium">一般只需按 App 提示重启对应的系统应用或使用 App 内提供的重启菜单。请优先使用 App 内置入口，避免直接强制停止系统进程。</p>
+          </details>
+          <details>
+            <summary class="title-medium">系统更新后功能失效怎么办？</summary>
+            <p class="body-medium">OriginOS 版本更新可能改变系统实现。请先确认原子模块已更新到最新版本，并查看 QQ 频道中的兼容性说明或反馈。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/icon.png" alt="" width="44" height="44">
+        <div>
+          <strong class="title-small">原子模块</strong>
+          <p class="body-small">让 OriginOS 6 更合你的心意。</p>
+        </div>
+      </div>
+      <nav class="footer__links" aria-label="页脚导航">
+        <a href="#highlights">使用体验</a>
+        <a href="#features">模块能力</a>
+        <a href="#download">获取方式</a>
+        <a href="#faq">常见问题</a>
+        <a href="legal/user-agreement.md">用户协议</a>
+        <a href="legal/privacy-policy.md">隐私政策</a>
+      </nav>
+      <div class="footer__meta">
+        <a class="footer__channel" href="https://pd.qq.com/s/ey1z0t4q5i" target="_blank" rel="noopener">加入 QQ 频道</a>
+        <span class="body-small">© <span id="year">2026</span> 原子模块 · OriginOS 6 系统增强</span>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="移动端导航">
+    <a class="bottom-nav__item" href="#highlights" data-nav="highlights">
+      <span class="bottom-nav__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 6.2L21 9l-5 4.3 1.6 6.7L12 16.8 6.4 20 8 13.3 3 9l6.6-.8L12 2Z"/></svg></span>
+      <span class="bottom-nav__label">体验</span>
+    </a>
+    <a class="bottom-nav__item" href="#features" data-nav="features">
+      <span class="bottom-nav__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"/></svg></span>
+      <span class="bottom-nav__label">能力</span>
+    </a>
+    <a class="bottom-nav__item" href="#download" data-nav="download">
+      <span class="bottom-nav__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9h4l-5 5-5-5h4V3ZM5 19h14v2H5v-2Z"/></svg></span>
+      <span class="bottom-nav__label">下载</span>
+    </a>
+    <a class="bottom-nav__item" href="#faq" data-nav="faq">
+      <span class="bottom-nav__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H8l-4 4V4Zm2 2v9.17L7.17 14H18V6H6Zm5 2h2v1.6c1 .2 1.8.9 1.8 1.9 0 .8-.4 1.3-1.3 1.8l-.8.4c-.3.2-.5.4-.5.7h-2c0-1 .5-1.7 1.4-2.2l.6-.3c.3-.2.5-.3.5-.6 0-.4-.4-.7-1-.7s-1.1.3-1.2.9H9.3c.1-1.3 1.1-2.2 2.7-2.5V8Z"/></svg></span>
+      <span class="bottom-nav__label">问答</span>
+    </a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
